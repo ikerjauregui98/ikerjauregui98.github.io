@@ -1,2 +1,23 @@
-title: "Iker Antonio Jauregui"  
-theme: minima 
+title: Iker Jáuregui
+author: Iker Jáuregui
+navbar-title: Mi portfolio
+subtitle: Periodista de datos e investigador | Visualización espacial y microdatos
+
+# Configuración del tema para GitHub Pages
+remote_theme: daattali/beautiful-jekyll
+plugins:
+  - jekyll-remote-theme
+
+# Enlaces de navegación superior
+navbar-links:
+  "Trabajos": "index"
+  "Sobre mí": "sobre-mi"
+
+# Redes y contacto
+avatar: "assets/img/avatar.jpg"
+github-username: ikerjauregui98
+email: ikerjauregui98@gmail.com
+
+# Formato de código y maquetación
+markdown: kramdown
+highlighter: rouge
