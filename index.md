@@ -6,7 +6,20 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
 
 <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 30px;">
 
-  <!-- FICHA 1: INFORME PISA -->
+<!-- FICHA 8: DECRETOS DE VIVIENDA -->
+  <div class="project-card" style="border: 1px solid #e1e4e8; border-radius: 10px; overflow: hidden; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.2s;">
+    <a href="{{ '/proyectos/impacto-decretos-vivienda/' | relative_url }}">
+      <img src="{{ '/assets/img/portada_decretos_vivienda.png' | relative_url }}" alt="Miniatura Decretos de Vivienda" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
+    </a>
+    <div style="padding: 20px;">
+      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
+        <a href="{{ '/proyectos/impacto-decretos-vivienda/' | relative_url }}" style="color: #222; text-decoration: none;">Ocho gráficos para entender el impacto de los decretos de vivienda</a>
+      </h3>
+      <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Evaluación estadística de precios, oferta disponible y compraventas tras las propuestas legislativas.</p>
+      <a href="{{ '/proyectos/impacto-decretos-vivienda/' | relative_url }}" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Ver investigación completa &rarr;</a>
+    </div>
+  </div>  
+<!-- FICHA 1: INFORME PISA -->
   <div class="project-card" style="border: 1px solid #e1e4e8; border-radius: 10px; overflow: hidden; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.2s;">
     <a href="{{ '/proyectos/informe-pisa-hundimiento/' | relative_url }}">
       <img src="{{ '/assets/img/portada_pisa.png' | relative_url }}" alt="Miniatura PISA" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
@@ -59,6 +72,20 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
       </h3>
       <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Cruce de datos térmicos y actividad económica en terrazas y restauración.</p>
       <a href="{{ '/proyectos/calor-extremo-hosteleria/' | relative_url }}" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Ver investigación completa &rarr;</a>
+    </div>
+  </div>
+
+<!-- FICHA 9: ESCUELAS CATÓLICAS -->
+  <div class="project-card" style="border: 1px solid #e1e4e8; border-radius: 10px; overflow: hidden; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.2s;">
+    <a href="{{ '/proyectos/escuelas-catolicas-espana/' | relative_url }}">
+      <img src="{{ '/assets/img/portada_escuelas_catolicas.png' | relative_url }}" alt="Miniatura Escuelas Católicas" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
+    </a>
+    <div style="padding: 20px;">
+      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
+        <a href="{{ '/proyectos/escuelas-catolicas-espana/' | relative_url }}" style="color: #222; text-decoration: none;">Así son las nuevas escuelas católicas: más exclusivas, menos religiosas</a>
+      </h3>
+      <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Mapa de distribución de centros, matriculación y financiación pública por comunidades.</p>
+      <a href="{{ '/proyectos/escuelas-catolicas-espana/' | relative_url }}" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Ver investigación completa &rarr;</a>
     </div>
   </div>
 
