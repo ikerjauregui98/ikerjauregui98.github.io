@@ -1,5 +1,4 @@
 ---
-
 layout: page
 title: "Sobre mí"
 subtitle: "Periodismo de datos, investigación y narrativa visual."
