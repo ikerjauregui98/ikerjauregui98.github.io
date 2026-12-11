@@ -1,0 +1,124 @@
+/* Titulares más compactos en las páginas de proyectos */
+.intro-header .page-heading h1 {
+  font-size: 2.1rem !important;
+  line-height: 1.25 !important;
+}
+
+.intro-header .page-heading .page-subheading {
+  font-size: 1.15rem !important;
+  line-height: 1.45 !important;
+}
+
+@media (max-width: 767px) {
+  .intro-header .page-heading h1 {
+    font-size: 1.65rem !important;
+  }
+  .intro-header .page-heading .page-subheading {
+    font-size: 1rem !important;
+  }
+}
+
+/* Paleta gris neutral global */
+:root {
+  --accent-gray: #4a5568;
+  --accent-gray-hover: #2d3748;
+  --accent-gray-soft: #edf2f7;
+  --accent-gray-border: #cbd5e0;
+}
+
+a,
+.post-preview a,
+.blog-post a,
+main a {
+  color: var(--accent-gray);
+}
+
+a:hover,
+a:focus,
+.post-preview a:hover,
+.blog-post a:hover,
+main a:hover {
+  color: var(--accent-gray-hover);
+}
+
+.cv-tab-btn.active,
+.cv-filter-btn.active,
+.nav-pills .nav-link.active,
+.btn-primary {
+  background-color: var(--accent-gray) !important;
+  border-color: var(--accent-gray) !important;
+  color: #ffffff !important;
+}
+
+.cv-tab-btn:hover,
+.cv-filter-btn:hover,
+.btn-primary:hover {
+  background-color: var(--accent-gray-hover) !important;
+  border-color: var(--accent-gray-hover) !important;
+}
+
+.cv-pill.active,
+.badge-accent {
+  background-color: var(--accent-gray-soft) !important;
+  color: var(--accent-gray-hover) !important;
+  border-color: var(--accent-gray-border) !important;
+}
+
+.cv-portrait,
+.cv-portrait-frame,
+.cv-avatar,
+.about-portrait,
+.profile-photo,
+.cv-portrait img,
+.cv-portrait-frame img,
+.about-portrait img {
+  border-color: var(--accent-gray-border) !important;
+  outline-color: var(--accent-gray-border) !important;
+}
+
+.cv-chip-link {
+  border-color: var(--accent-gray-border, #cbd5e0) !important;
+  color: var(--accent-gray-hover, #2d3748) !important;
+}
+
+.cv-chip-link.primary {
+  background: var(--accent-gray, #4a5568) !important;
+  border-color: var(--accent-gray, #4a5568) !important;
+  color: #ffffff !important;
+}
+
+.cv-chip-link.primary:hover,
+.cv-chip-link.primary:focus {
+  background: var(--accent-gray-hover, #2d3748) !important;
+  border-color: var(--accent-gray-hover, #2d3748) !important;
+  color: #ffffff !important;
+}
+/* Nombre de empresa / enlace en experiencia */
+.cv-job-company {
+  color: var(--accent-gray, #4a5568) !important;
+  font-weight: 600;
+}
+
+.cv-job-company:hover,
+.cv-job-company:focus {
+  color: var(--accent-gray-hover, #2d3748) !important;
+}
+
+/* Contorno del retrato y posibles contenedores/marcos */
+.cv-portrait,
+.cv-portrait-wrap,
+.cv-portrait-container,
+.cv-portrait-box,
+.cv-photo,
+.cv-photo-wrap,
+.cv-photo-frame,
+.cv-portrait img,
+.cv-portrait-wrap img,
+.cv-portrait-container img,
+.cv-portrait-box img,
+.cv-photo img,
+.cv-photo-wrap img,
+.cv-photo-frame img {
+  border-color: var(--accent-gray-border, #cbd5e0) !important;
+  outline-color: var(--accent-gray-border, #cbd5e0) !important;
+}
