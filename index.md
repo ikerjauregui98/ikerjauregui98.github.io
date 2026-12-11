@@ -12,8 +12,6 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
       <img src="{{ '/assets/img/portada_elecciones_graficos.png' | relative_url }}" alt="Miniatura claves victoria derecha en gráficos" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
     </a>
     <div style="padding: 20px;">
-      <span style="font-size: 0.8rem; color: #007bff; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">El Confidencial &bull; 30/11/2026</span>
-      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
         <a href="https://www.elconfidencial.com/espana/elecciones-generales/2026-11-30/del-auge-vox-al-desplome-izquierda-claves-victoria-derecha-en-graficos-cbtr_4475354/" target="_blank" rel="noopener noreferrer" style="color: #222; text-decoration: none;">Del auge de Vox al desplome de la izquierda: claves de la victoria de la derecha en gráficos</a>
       </h3>
       <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Análisis visual y electoral publicado en Elecciones Generales de El Confidencial.</p>
@@ -26,11 +24,9 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
       <img src="{{ '/assets/img/portada_29n_ia.png' | relative_url }}" alt="Miniatura elecciones 29N e inteligencia artificial" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
     </a>
     <div style="padding: 20px;">
-      <span style="font-size: 0.8rem; color: #007bff; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">El Confidencial &bull; 28/11/2026</span>
-      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
-        <a href="https://www.elconfidencial.com/tecnologia/2026-11-28/elecciones-29n-inteligencia-artificial-frente-amplio-vox-pp-psoe-chatgpt-claude-gemini_4473253/" target="_blank" rel="noopener noreferrer" style="color: #222; text-decoration: none;">Elecciones 29N e inteligencia artificial: Frente Amplio, Vox, PP y PSOE ante ChatGPT, Claude y Gemini</a>
+        <a href="https://www.elconfidencial.com/tecnologia/2026-11-28/elecciones-29n-inteligencia-artificial-frente-amplio-vox-pp-psoe-chatgpt-claude-gemini_4473253/" target="_blank" rel="noopener noreferrer" style="color: #222; text-decoration: none;">Si le preguntas a la IA por quién votar, muchas dirán Frente Amplio o Vox</a>
       </h3>
-      <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Investigación publicada en Tecnología de El Confidencial sobre partidos e IA.</p>
+      <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;"> ¿Cómo funcionan las tripas de la IA cuando le haces preguntas electorales?</p>
       <a href="https://www.elconfidencial.com/tecnologia/2026-11-28/elecciones-29n-inteligencia-artificial-frente-amplio-vox-pp-psoe-chatgpt-claude-gemini_4473253/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Leer en El Confidencial &rarr;</a>
     </div>
   </div>
@@ -40,8 +36,6 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
       <img src="{{ '/assets/img/portada_ceuta_melilla.png' | relative_url }}" alt="Miniatura Ceuta y Melilla en las urnas" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
     </a>
     <div style="padding: 20px;">
-      <span style="font-size: 0.8rem; color: #007bff; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">El Confidencial &bull; 30/11/2026</span>
-      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
         <a href="https://www.elconfidencial.com/espana/2026-11-30/ceuta-urda-melilla-urnas-tragedia-cambio-electoral_4475332/" target="_blank" rel="noopener noreferrer" style="color: #222; text-decoration: none;">Ceuta y Melilla ante las urnas: el cambio electoral</a>
       </h3>
       <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Crónica y análisis electoral publicado en la sección de España de El Confidencial.</p>
@@ -142,6 +136,21 @@ subtitle: Selección de trabajos, análisis de microdatos y visualización de da
       </h3>
       <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Patrones de onomástica analizados a partir de los registros censales del España y Latam.</p>
       <a href="{{ '/proyectos/nombres-vascos/' | relative_url }}" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Ver investigación completa &rarr;</a>
+    </div>
+  </div>
+
+<!-- FICHA: HIJOS DE CLASES ALTAS ESPAÑOLAS -->
+  <div class="project-card" style="border: 1px solid #e1e4e8; border-radius: 10px; overflow: hidden; background: #ffffff; box-shadow: 0 4px 12px rgba(0,0,0,0.05); transition: transform 0.2s;">
+    <a href="https://www.elconfidencial.com/espana/2026-09-24/que-esta-pasando-hijos-clases-altas-espanolas-cbtr_4430077/" target="_blank" rel="noopener noreferrer">
+      <img src="{{ '/assets/img/portada_clases_altas.png' | relative_url }}" alt="Miniatura hijos de clases altas españolas" style="width: 100%; height: 180px; object-fit: contain; background-color: #ffffff; display: block; border-bottom: 1px solid #e1e4e8;">
+    </a>
+    <div style="padding: 20px;">
+      <span style="font-size: 0.8rem; color: #007bff; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px;">El Confidencial &bull; 24/09/2026</span>
+      <h3 style="font-size: 1.2rem; margin: 10px 0 8px 0;">
+        <a href="https://www.elconfidencial.com/espana/2026-09-24/que-esta-pasando-hijos-clases-altas-espanolas-cbtr_4430077/" target="_blank" rel="noopener noreferrer" style="color: #222; text-decoration: none;">Qué está pasando con los hijos de las clases altas españolas</a>
+      </h3>
+      <p style="font-size: 0.95rem; color: #555; line-height: 1.4; margin-bottom: 15px;">Reportaje publicado en la sección de España de El Confidencial.</p>
+      <a href="https://www.elconfidencial.com/espana/2026-09-24/que-esta-pasando-hijos-clases-altas-espanolas-cbtr_4430077/" target="_blank" rel="noopener noreferrer" style="font-size: 0.85rem; font-weight: bold; color: #007bff; text-decoration: none;">Leer en El Confidencial &rarr;</a>
     </div>
   </div>
 
