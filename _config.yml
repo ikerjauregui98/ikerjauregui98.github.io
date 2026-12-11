@@ -10,7 +10,6 @@ plugins:
 
 # Enlaces de navegación superior
 navbar-links:
-  "Trabajos": "index"
   "Sobre mí": "sobre-mi"
 
 # Redes y contacto
@@ -21,3 +20,12 @@ email: ikerjauregui98@gmail.com
 # Formato de código y maquetación
 markdown: kramdown
 highlighter: rouge
+
+site-css:
+  - "/assets/css/custom-styles.css"
+
+defaults:
+  - scope:
+      path: "proyectos"
+    values:
+      css-class: "proyecto-detalle"
