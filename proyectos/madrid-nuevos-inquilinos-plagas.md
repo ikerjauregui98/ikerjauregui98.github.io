@@ -26,15 +26,7 @@ A partir de registros abiertos y solicitudes de información pública al Ayuntam
 
 **Total**
 <div style="width: 100%; margin: 20px 0;">
-  <iframe title="Visualización interactiva 2: Los barrios más afectados por plagas en Madrid - Total" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/Ip6hB/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
-</div>
-**Ratas**
-<div style="width: 100%; margin: 20px 0;">
-  <iframe title="Visualización interactiva 2: Los barrios más afectados por plagas en Madrid - Ratas" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/ICeJH/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
-</div>
-**Cucarachas**
-<div style="width: 100%; margin: 20px 0;">
-  <iframe title="Visualización interactiva 2: Los barrios más afectados por plagas en Madrid - Cucarachas" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/7voDr/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
+  <iframe title="Visualización interactiva 2: Los barrios más afectados por plagas en Madrid - Total" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/Ip6hB/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="780"></iframe>
 </div>
 
 ---

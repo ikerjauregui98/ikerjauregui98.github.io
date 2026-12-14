@@ -19,18 +19,14 @@ Para medir objetivamente el desgaste competitivo de cada selección durante el M
 ### Visualizaciones Interactivas
 
 <div style="width: 100%; margin: 25px 0;">
-  <iframe title="Visualización interactiva 1: Minutos acumulados por selección" aria-label="Interactive chart" src="https://datos.elconfidencial.com/mundial-2026-minutos-seleccion/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="540"></iframe>
+  <img src="{{ '/assets/img/mundial-1.png' | relative_url }}" alt="Recomendación de voto en modelos de IA" style="width: 100%; height: auto; display: block; border-radius: 6px;">
 </div>
-
-> *Nota: Gráfico alojado en `datos.elconfidencial.com` (verificar si permite embed externo o sustituir por captura con enlace).*
 
 ---
 
 <div style="width: 100%; margin: 25px 0;">
-  <iframe title="Visualización interactiva 2: Calor y condiciones térmicas en los partidos" aria-label="Interactive chart" src="https://datos.elconfidencial.com/mundial-2026-calor-partidos/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="540"></iframe>
+  <img src="{{ '/assets/img/mundial-2.png' | relative_url }}" alt="Recomendación de voto en modelos de IA" style="width: 100%; height: auto; display: block; border-radius: 6px;">
 </div>
-
-> *Nota: Gráfico alojado en `datos.elconfidencial.com` (verificar si permite embed externo o sustituir por captura con enlace).*
 
 ---
 

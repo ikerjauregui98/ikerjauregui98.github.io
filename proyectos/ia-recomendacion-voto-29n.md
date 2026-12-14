@@ -19,10 +19,8 @@ Para evaluar cómo responden los grandes modelos de lenguaje (ChatGPT, Claude y 
 ### Visualizaciones Interactivas
 
 <div style="width: 100%; margin: 25px 0;">
-  <iframe title="Visualización interactiva 1: Recomendación de voto en modelos de IA" aria-label="Interactive chart" src="https://datos.elconfidencial.com/llms-recomendacion-voto2026/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="560"></iframe>
+  <img src="{{ '/assets/img/ia-1.png' | relative_url }}" alt="Recomendación de voto en modelos de IA" style="width: 100%; height: auto; display: block; border-radius: 6px;">
 </div>
-
-> *Nota: Este gráfico está alojado en el contenedor propio de El Confidencial (`datos.elconfidencial.com`). Si restringe la inserción externa en tu dominio, puedes sustituirlo por una captura estática enlazada a la pieza.*
 
 ---
 
