@@ -18,14 +18,12 @@ A partir de registros abiertos y solicitudes de información pública al Ayuntam
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Evolución de denuncias por plagas en Madrid
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Evolución de denuncias por plagas en Madrid" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/FVDXj/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2: Los barrios más afectados por plagas en Madrid
 **Total**
 <div style="width: 100%; margin: 20px 0;">
   <iframe title="Visualización interactiva 2: Los barrios más afectados por plagas en Madrid - Total" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/Ip6hB/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>

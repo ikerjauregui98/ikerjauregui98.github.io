@@ -18,7 +18,6 @@ A partir del escrutinio detallado por municipios y secciones censales de las ele
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Resultados en Ceuta y Melilla (29-N)
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Resultados en Ceuta y Melilla (29-N)" aria-label="Interactive chart" src="https://datos.elconfidencial.com/29N_ciudades_autonomas-301126" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="540"></iframe>
 </div>
@@ -27,7 +26,6 @@ A partir del escrutinio detallado por municipios y secciones censales de las ele
 
 ---
 
-#### 2. Visualización interactiva 2: Voto en municipios afectados por accidentes ferroviarios
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2: Voto en municipios afectados por accidentes ferroviarios" aria-label="Interactive chart" src="https://datos.elconfidencial.com/29N_accidentes_AVE-301126" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="540"></iframe>
 </div>

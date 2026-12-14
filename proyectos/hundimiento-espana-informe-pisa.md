@@ -18,14 +18,12 @@ Para este análisis se examinaron las puntuaciones de la evaluación PISA a part
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Evolución y desglose autonómico en PISA
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Evolución y desglose autonómico en PISA" aria-label="Interactive chart" src="https://flo.uri.sh/visualisation/30186392/embed" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="560"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2: Uso de IA y rendimiento educativo (España vs. OCDE)
 **España**
 <div style="width: 100%; margin: 20px 0;">
   <iframe title="Visualización interactiva 2: Uso de IA y rendimiento educativo (España vs. OCDE) - España" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/YsFWY/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="500"></iframe>

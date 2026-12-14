@@ -18,14 +18,12 @@ Para rastrear la difusión de nombres de origen vasco fuera de Euskadi y Navarra
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Expansión internacional de nombres vascos
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Expansión internacional de nombres vascos" aria-label="Interactive chart" src="https://flo.uri.sh/visualisation/30332604/embed" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="560"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2: Evolución de registros
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2: Evolución de registros" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/vS2b8/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>

@@ -18,14 +18,12 @@ Para este especial postelectoral se cruzaron los resultados provisionales del es
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/CfZ9z/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/L6Gld/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>

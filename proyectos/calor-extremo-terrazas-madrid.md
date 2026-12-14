@@ -18,14 +18,12 @@ Para cuantificar el impacto de las olas de calor y las noches tropicales sobre l
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Mapa y distribución de terrazas
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Mapa y distribución de terrazas" aria-label="Interactive chart" src="https://flo.uri.sh/visualisation/29705151/embed" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="560"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2: Impacto térmico y actividad
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2: Impacto térmico y actividad" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/xUb8J/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>

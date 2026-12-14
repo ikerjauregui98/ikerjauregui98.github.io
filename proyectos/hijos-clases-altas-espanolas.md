@@ -18,14 +18,12 @@ A partir de encuestas longitudinales de condiciones de vida y módulos de transm
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/b4wFs/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>
 
 ---
 
-#### 2. Visualización interactiva 2
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/rK4A3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>

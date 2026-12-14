@@ -18,7 +18,6 @@ Para evaluar cómo responden los grandes modelos de lenguaje (ChatGPT, Claude y 
 
 ### Visualizaciones Interactivas
 
-#### 1. Visualización interactiva 1: Recomendación de voto en modelos de IA
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 1: Recomendación de voto en modelos de IA" aria-label="Interactive chart" src="https://datos.elconfidencial.com/llms-recomendacion-voto2026/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="560"></iframe>
 </div>
@@ -27,7 +26,6 @@ Para evaluar cómo responden los grandes modelos de lenguaje (ChatGPT, Claude y 
 
 ---
 
-#### 2. Visualización interactiva 2
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Visualización interactiva 2" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/SvGmH/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="520"></iframe>
 </div>

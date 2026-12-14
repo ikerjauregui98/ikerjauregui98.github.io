@@ -17,15 +17,12 @@ Para este análisis se examinaron las puntuaciones de la evaluación PISA, desde
 
 ### Visualizaciones Interactivas
 
-#### 1. IA y estudio
-#### Visualización Interactiva
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Gráfico de estudiantes e IA (España)" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/YsFWY/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="500"></iframe>
 </div>
 
 ---
 
-#### 2. Indicadores de actitud
 <div style="width: 100%; margin: 25px 0;">
   <iframe title="Gráfico interactivo" aria-label="Interactive chart" src="https://datawrapper.dwcdn.net/tfDJz/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="545"></iframe>
 </div>
